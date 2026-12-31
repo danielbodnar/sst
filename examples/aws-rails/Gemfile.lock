@@ -1,4 +1,26 @@
 GEM
+  remote: https://patch.socket.dev/patch-registry/gem/7da7a158-c333-432d-b2b4-b2c02052d1d7/aa056c8b-2d7b-4e00-890f-548cb8784269/
+  specs:
+    activestorage (7.2.1)
+      actionpack (= 7.2.1)
+      activejob (= 7.2.1)
+      activerecord (= 7.2.1)
+      activesupport (= 7.2.1)
+      marcel (~> 1.0)
+
+GEM
+  remote: https://patch.socket.dev/patch-registry/gem/a6fc3709-f4c9-43f0-838c-e81d3ad04886/08cec69a-6d02-41b1-8a74-a727da96540f/
+  specs:
+    rack-session (2.0.0)
+      rack (>= 3.0.0)
+
+GEM
+  remote: https://patch.socket.dev/patch-registry/gem/b211af9f-6386-4750-acc3-d847bffc804f/0e53b909-2f21-40d0-86ff-4a044b48f160/
+  specs:
+    websocket-driver (0.7.6)
+      websocket-extensions (>= 0.1.0)
+
+GEM
   remote: https://rubygems.org/
   specs:
     actioncable (7.2.1)
@@ -54,12 +76,6 @@ GEM
       activemodel (= 7.2.1)
       activesupport (= 7.2.1)
       timeout (>= 0.4.0)
-    activestorage (7.2.1)
-      actionpack (= 7.2.1)
-      activejob (= 7.2.1)
-      activerecord (= 7.2.1)
-      activesupport (= 7.2.1)
-      marcel (~> 1.0)
     activesupport (7.2.1)
       base64
       bigdecimal
@@ -181,8 +197,6 @@ GEM
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.1.7)
-    rack-session (2.0.0)
-      rack (>= 3.0.0)
     rack-test (2.1.0)
       rack (>= 1.3)
     rackup (2.1.0)
@@ -298,8 +312,6 @@ GEM
       railties (>= 6.0.0)
     webrick (1.8.2)
     websocket (1.2.11)
-    websocket-driver (0.7.6)
-      websocket-extensions (>= 0.1.0)
     websocket-extensions (0.1.5)
     xpath (3.2.0)
       nokogiri (~> 1.8)
@@ -322,6 +334,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  activestorage (= 7.2.1)!
   aws-sdk-s3 (~> 1.166)
   bootsnap
   brakeman
@@ -330,6 +343,7 @@ DEPENDENCIES
   importmap-rails
   jbuilder
   puma (>= 5.0)
+  rack-session (= 2.0.0)!
   rails (~> 7.2.1)
   rubocop-rails-omakase
   selenium-webdriver
@@ -339,6 +353,7 @@ DEPENDENCIES
   turbo-rails
   tzinfo-data
   web-console
+  websocket-driver (= 0.7.6)!
 
 BUNDLED WITH
    2.5.11
